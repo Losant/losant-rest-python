@@ -143,7 +143,7 @@ class Client(object):
 
     User API for accessing platform data
 
-    Built For Version 1.31.0
+    Built For Version 1.32.1
     """
 
     def __init__(self, auth_token=None, url="https://api.losant.com"):
@@ -259,7 +259,7 @@ class Client(object):
             params = {}
 
         headers["Accept"] = "application/json"
-        headers["Accept-Version"] = "^1.31.0"
+        headers["Accept-Version"] = "^1.32.1"
         if self.auth_token:
             headers["Authorization"] = "Bearer {0}".format(self.auth_token)
 
